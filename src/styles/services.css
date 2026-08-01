@@ -1,0 +1,401 @@
+/* =====================================================
+   SERVICES SECTION
+===================================================== */
+
+.services-section {
+  padding: 90px 20px;
+  background: #f8fbff;
+}
+
+.services-container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+.services-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 40px;
+  margin-bottom: 70px;
+  flex-wrap: wrap;
+}
+
+.services-heading {
+  max-width: 650px;
+}
+
+.services-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: #eaf2ff;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 18px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.services-heading h2 {
+  font-size: 44px;
+  color: #0f172a;
+  margin-bottom: 18px;
+  line-height: 1.15;
+}
+
+.services-heading h2 span {
+  color: #2563eb;
+}
+
+.services-heading p {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 17px;
+}
+
+/* ===========================
+   Filter Buttons
+=========================== */
+
+.filter-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.filter-btn {
+  padding: 11px 22px;
+  border-radius: 40px;
+  border: 1px solid #e2e8f0;
+  cursor: pointer;
+  background: white;
+  color: #475569;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.35s;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.filter-btn:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.filter-btn.active {
+  background: linear-gradient(135deg,#2563eb,#38bdf8);
+  color: white;
+}
+/* =====================================================
+   SERVICES GRID
+===================================================== */
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:28px;
+    align-items:stretch;
+}
+
+/* ===========================
+   Service Card
+=========================== */
+.service-card-body{
+    display:flex;
+    flex-direction:column;
+    flex:1;
+
+    padding:22px;
+}
+.service-card{
+    display:flex;
+    flex-direction:column;
+
+    height:100%;
+    min-height:285px;
+
+    border-radius:22px;
+    overflow:hidden;
+
+    background:#fff;
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 34%;
+  width: 100%;
+}
+
+
+
+.service-card:hover {
+  transform: translateY(-10px);
+  border-color: #2563eb;
+  box-shadow: 0 18px 45px rgba(37, 99, 235, 0.18);
+}
+.service-card {
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+/* ===========================
+   Top Area
+=========================== */
+
+.service-top {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 0 20px;
+  z-index: 2;
+}
+.service-icon {
+  width: 62px;
+  height: 62px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #ffffff;
+
+  color: #2563eb;
+
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.12);
+
+  transition: all .3s ease;
+}
+
+.service-icon svg {
+  width: 28px;
+  height: 28px;
+
+  color: #2563eb;
+  stroke-width: 2.2;
+}
+
+.service-card:hover .service-icon {
+  transform: translateY(-2px) scale(1.05);
+}
+.service-category {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  background: #eef5ff;
+  color: #2563eb;
+
+  padding: 6px 12px;
+
+  border-radius: 30px;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
+
+/* ===========================
+   Content
+=========================== */
+
+.service-title {
+  margin-top: 18px;
+  margin-bottom: 15px;
+  color: #0f172a;
+  font-size: 24px;
+  font-weight: 700;
+  position: relative;
+  z-index: 2;
+}
+
+.service-description {
+  color: #64748b;
+  line-height: 1.6;
+  min-height:48px;
+  font-size: 15px;
+  position: relative;
+  z-index: 2;
+}
+.service-divider{
+    margin:18px 0;
+}
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.service-footer {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #e2e8f0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+
+  position: relative;
+  z-index: 2;
+}
+
+.service-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.service-duration {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #64748b;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.service-price {
+  font-size: 28px;
+  color: #0f172a;
+  font-weight: 800;
+  display:flex;
+    flex-direction:column;
+
+}
+
+.service-price span {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+  display:block;
+  margin-top:2px;
+}
+
+/* ===========================
+   Book Button
+=========================== */
+
+.book-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  align-self:flex-end;
+  padding: 12px 22px;
+
+  background: #0f172a;
+  color: white;
+  min-width:145px;
+  justify-content:center;
+  border: none;
+  border-radius: 50px;
+
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  transition: all 0.3s ease;
+}
+
+.book-btn:hover {
+  background: #2563eb;
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width: 1024px) {
+
+  .services-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .services-section {
+    padding: 70px 20px;
+  }
+
+  .services-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .services-heading h2 {
+    font-size: 36px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .service-footer {
+    /* flex-direction: column; */
+    align-items: flex-start;
+  }
+  .service-info{
+    width:100%;
+}
+
+  .book-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .services-heading h2 {
+    font-size: 30px;
+  }
+
+  .services-heading p {
+    font-size: 15px;
+  }
+
+  .service-card {
+    padding: 22px;
+  }
+
+  .service-title {
+    font-size: 22px;
+  }
+
+  .service-price {
+    font-size: 20px;
+  }
+
+  .filter-buttons {
+    width: 100%;
+  }
+
+  .filter-btn {
+    flex: 1;
+    text-align: center;
+  }
+
+}

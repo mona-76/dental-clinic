@@ -1,0 +1,413 @@
+/* ===========================
+   Base Button
+=========================== */
+
+
+.ui-button {
+
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:8px;
+
+
+border:none;
+
+outline:none;
+
+cursor:pointer;
+
+
+font-family:
+
+"Inter",
+sans-serif;
+
+
+font-size:15px;
+
+font-weight:600;
+
+
+border-radius:999px;
+
+
+transition:
+
+all .3s ease;
+
+
+text-decoration:none;
+
+
+}
+
+
+
+
+
+.ui-button:disabled {
+
+
+opacity:.6;
+
+cursor:not-allowed;
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   Primary Button
+=========================== */
+
+
+.ui-button.primary {
+
+
+background:#0b8f86;
+
+color:white;
+
+
+padding:14px 30px;
+
+
+box-shadow:
+
+0 10px 25px rgba(11,143,134,.25);
+
+
+}
+
+
+
+
+
+.ui-button.primary:hover {
+
+
+background:#08746d;
+
+
+transform:
+
+translateY(-3px);
+
+
+box-shadow:
+
+0 15px 30px rgba(11,143,134,.35);
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   Secondary Button
+=========================== */
+
+
+.ui-button.secondary {
+
+
+background:white;
+
+color:#0b8f86;
+
+
+border:
+
+1px solid #0b8f86;
+
+
+padding:14px 30px;
+
+
+}
+
+
+
+
+
+.ui-button.secondary:hover {
+
+
+background:#0b8f86;
+
+color:white;
+
+
+transform:
+
+translateY(-3px);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Dark Button
+=========================== */
+
+
+.ui-button.dark {
+
+
+background:#102a43;
+
+color:white;
+
+
+padding:14px 30px;
+
+
+}
+
+
+
+
+.ui-button.dark:hover {
+
+
+background:#243b53;
+
+
+transform:
+
+translateY(-3px);
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Ghost Button
+=========================== */
+
+
+.ui-button.ghost {
+
+
+background:transparent;
+
+
+color:#0b8f86;
+
+
+padding:12px 20px;
+
+
+}
+
+
+
+
+.ui-button.ghost:hover {
+
+
+background:#e6fffa;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Sizes
+=========================== */
+
+
+/* Small */
+
+
+.ui-button.small {
+
+
+font-size:13px;
+
+padding:10px 20px;
+
+
+}
+
+
+
+
+
+
+/* Medium */
+
+
+.ui-button.medium {
+
+
+font-size:15px;
+
+padding:14px 30px;
+
+
+}
+
+
+
+
+
+
+
+/* Large */
+
+
+.ui-button.large {
+
+
+font-size:17px;
+
+padding:17px 38px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Button Animation
+=========================== */
+
+
+.ui-button {
+
+position:relative;
+
+overflow:hidden;
+
+isolation:isolate;
+
+}
+
+
+
+
+.ui-button::after {
+
+
+content:"";
+
+position:absolute;
+
+
+width:0;
+
+height:0;
+
+
+background:
+
+rgba(255,255,255,.25);
+
+
+border-radius:50%;
+
+
+transform:translate(-50%,-50%);
+
+
+transition:.5s;
+
+
+}
+
+
+
+
+
+.ui-button:active::after {
+
+
+width:250px;
+
+height:250px;
+
+
+}
+
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Responsive
+=========================== */
+
+
+@media(max-width:600px){
+
+
+
+.ui-button.large {
+
+
+width:100%;
+
+
+}
+
+
+
+.ui-button {
+
+
+font-size:14px;
+
+
+}
+
+
+
+}

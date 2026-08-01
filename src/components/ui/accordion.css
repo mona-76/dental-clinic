@@ -1,0 +1,338 @@
+/* ===========================
+   Accordion Wrapper
+=========================== */
+
+
+.accordion {
+
+
+width:100%;
+
+
+}
+
+
+
+
+
+/* ===========================
+   Accordion Item
+=========================== */
+
+
+.accordion-item {
+
+
+border-bottom:
+
+1px solid #d9e2ec;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Trigger
+=========================== */
+
+
+.accordion-trigger {
+
+
+width:100%;
+
+
+display:flex;
+
+
+align-items:center;
+
+
+justify-content:space-between;
+
+
+gap:20px;
+
+
+background:none;
+
+
+border:none;
+
+
+padding:22px 0;
+
+
+cursor:pointer;
+
+
+text-align:left;
+
+
+font-family:
+
+"Inter",
+sans-serif;
+
+
+font-size:16px;
+
+
+font-weight:600;
+
+
+color:#102a43;
+
+
+transition:.3s ease;
+
+
+}
+
+
+
+
+
+
+
+
+.accordion-trigger:hover {
+
+
+color:#0b8f86;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Icon
+=========================== */
+
+
+.accordion-icon {
+
+
+width:20px;
+
+
+height:20px;
+
+
+color:#627d98;
+
+
+transition:
+
+transform .3s ease;
+
+
+flex-shrink:0;
+
+
+}
+
+
+
+
+
+
+.accordion-item.active 
+.accordion-icon {
+
+
+transform:
+
+rotate(180deg);
+
+
+color:#0b8f86;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Content Animation
+=========================== */
+
+
+.accordion-content {
+
+
+display:grid;
+
+
+grid-template-rows:0fr;
+
+
+transition:
+
+grid-template-rows .35s ease;
+
+
+overflow:hidden;
+
+
+}
+
+
+
+
+
+
+.accordion-content.show {
+
+
+grid-template-rows:1fr;
+
+
+}
+
+
+
+
+
+
+
+
+.accordion-content-inner {
+
+
+overflow:hidden;
+
+
+padding-bottom:0;
+
+
+font-size:15px;
+
+
+line-height:1.7;
+
+
+color:#627d98;
+
+
+transition:.3s ease;
+
+
+}
+
+
+
+
+
+
+
+.accordion-content.show 
+.accordion-content-inner {
+
+
+padding-bottom:22px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   FAQ Variant
+=========================== */
+
+
+.accordion.faq {
+
+
+background:white;
+
+
+border-radius:18px;
+
+
+}
+
+
+
+
+
+
+
+
+
+.accordion.faq .accordion-item {
+
+
+padding:0 20px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ===========================
+   Responsive
+=========================== */
+
+
+@media(max-width:600px){
+
+
+
+.accordion-trigger {
+
+
+font-size:15px;
+
+
+padding:18px 0;
+
+
+}
+
+
+
+.accordion-content-inner {
+
+
+font-size:14px;
+
+
+}
+
+
+
+}

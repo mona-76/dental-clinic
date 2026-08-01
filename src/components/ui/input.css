@@ -1,0 +1,62 @@
+.input {
+
+  display: flex;
+
+  height: 38px;
+
+  width: 100%;
+
+  border-radius: 8px;
+
+  border: 1px solid #d7dce5;
+
+  background: transparent;
+
+  padding: 8px 12px;
+
+  font-size: 15px;
+
+  color: #1f2937;
+
+  outline: none;
+
+  transition: all 0.2s ease;
+
+}
+
+
+.input::placeholder {
+
+  color: #9ca3af;
+
+}
+
+
+
+.input:focus {
+
+  border-color: #0ea5e9;
+
+  box-shadow: 0 0 0 3px rgba(14,165,233,0.15);
+
+}
+
+
+
+.input:disabled {
+
+  cursor: not-allowed;
+
+  opacity: 0.5;
+
+}
+
+
+
+.input[type="file"] {
+
+  border: none;
+
+  padding: 0;
+
+}

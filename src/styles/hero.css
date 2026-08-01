@@ -1,0 +1,927 @@
+/* ===========================
+   HERO SECTION
+=========================== */
+
+.hero {
+  position: relative;
+
+  min-height: 100vh;
+
+  overflow: hidden;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f5f8ff 0%,
+      #ffffff 48%,
+      #effdfd 100%
+    );
+}
+
+
+/* ===========================
+   BACKGROUND
+=========================== */
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+
+  pointer-events: none;
+}
+
+
+.hero-grid {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  opacity: 0.25;
+
+  pointer-events: none;
+}
+
+
+/* ===========================
+   BACKGROUND GLOW
+=========================== */
+
+.circle {
+  position: absolute;
+
+  border-radius: 50%;
+
+  pointer-events: none;
+
+  filter: blur(75px);
+}
+
+
+.circle1 {
+  width: 430px;
+  height: 430px;
+
+  left: -200px;
+  top: -100px;
+
+  background: rgba(76, 124, 255, 0.13);
+}
+
+
+.circle2 {
+  width: 500px;
+  height: 500px;
+
+  right: -220px;
+  top: 40px;
+
+  background: rgba(45, 215, 205, 0.11);
+}
+
+
+.circle3 {
+  width: 400px;
+  height: 400px;
+
+  left: 40%;
+  bottom: -280px;
+
+  background: rgba(37, 145, 255, 0.07);
+}
+
+
+/* ===========================
+   HERO CONTAINER
+=========================== */
+
+.hero-container {
+  position: relative;
+
+  z-index: 2;
+
+  width: min(
+    calc(100% - 80px),
+    1320px
+  );
+
+  min-height: 100vh;
+
+  margin: 0 auto;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 0.95fr)
+    minmax(500px, 0.95fr);
+
+  align-items: center;
+
+  gap: 65px;
+
+  padding:
+    125px 0
+    65px;
+}
+
+
+/* ===========================
+   LEFT CONTENT
+=========================== */
+
+.hero-content {
+  position: relative;
+
+  z-index: 5;
+
+  max-width: 610px;
+}
+
+
+/* ===========================
+   BADGE
+=========================== */
+
+.hero-badge {
+  width: fit-content;
+
+  display: flex;
+  align-items: center;
+
+  gap: 8px;
+
+  padding: 8px 15px;
+
+  border:
+    1px solid rgba(37, 99, 235, 0.16);
+
+  border-radius: 999px;
+
+  background:
+    rgba(255, 255, 255, 0.72);
+
+  color: #3167c9;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.7px;
+
+  text-transform: uppercase;
+
+  box-shadow:
+    0 8px 25px rgba(37, 99, 235, 0.04);
+}
+
+
+.hero-badge svg {
+  color: #2563eb;
+}
+
+
+/* ===========================
+   TITLE
+=========================== */
+.hero-title {
+  font-size:
+    clamp(50px, 4.7vw, 68px);
+}
+.hero-title {
+  display: flex;
+
+  flex-direction: column;
+
+  margin: 32px 0 0;
+
+  color: #0f172a;
+
+  line-height: 0.98;
+
+  letter-spacing: -3.5px;
+
+  font-weight: 750;
+}
+
+
+/*
+   IMPORTANT:
+   Normal title lines stay DARK.
+*/
+
+.hero-title > span:not(.gradient-text) {
+  color: #0f172a;
+}
+
+
+/* Gradient lines */
+
+.gradient-text {
+  background:
+    linear-gradient(
+      90deg,
+      #2563eb 0%,
+      #197eea 48%,
+      #16c7d9 100%
+    );
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+  color: transparent;
+}
+
+
+/* ===========================
+   DESCRIPTION
+=========================== */
+
+.hero-description {
+  max-width: 570px;
+
+  margin: 30px 0 0;
+
+  color: #687991;
+
+  font-size: 16px;
+
+  line-height: 1.75;
+}
+
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.hero-buttons {
+  display: flex;
+  align-items: center;
+
+  gap: 14px;
+
+  margin-top: 34px;
+}
+
+
+.btn-primary,
+.btn-secondary {
+  height: 54px;
+
+  padding: 0 25px;
+
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  border-radius: 999px;
+
+  font-size: 13px;
+
+  font-weight: 700;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+
+/* Primary */
+
+.btn-primary {
+  min-width: 210px;
+
+  color: white;
+
+  background:
+    linear-gradient(
+      100deg,
+      #2563eb 0%,
+      #2d79eb 48%,
+      #16c7d9 100%
+    );
+
+  box-shadow:
+    0 14px 30px
+    rgba(37, 99, 235, 0.22);
+}
+
+
+.btn-primary:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 18px 35px
+    rgba(37, 99, 235, 0.28);
+}
+
+
+/* Secondary */
+
+.btn-secondary {
+  min-width: 205px;
+
+  color: #172033;
+
+  background:
+    rgba(255, 255, 255, 0.76);
+
+  border:
+    1px solid #dce5ef;
+}
+
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+
+  color: #2563eb;
+
+  border-color: #b8cdf2;
+
+  box-shadow:
+    0 12px 25px rgba(15, 23, 42, 0.07);
+}
+
+
+/* ===========================
+   HERO STATS
+=========================== */
+
+.hero-stats {
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-top: 38px;
+}
+
+
+.stat-card {
+  min-width: 160px;
+
+  min-height: 58px;
+
+  padding: 8px 14px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  border:
+    1px solid rgba(200, 214, 232, 0.72);
+
+  border-radius: 999px;
+
+  background:
+    rgba(255, 255, 255, 0.74);
+
+  box-shadow:
+    0 10px 30px
+    rgba(35, 65, 105, 0.05);
+
+  backdrop-filter: blur(10px);
+}
+
+
+.stat-icon {
+  width: 34px;
+  height: 34px;
+
+  flex-shrink: 0;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: #edf4ff;
+
+  color: #2868ed;
+}
+
+
+.stat-content {
+  min-width: 0;
+}
+
+
+.stat-number {
+  margin: 0;
+
+  color: #162039;
+
+  font-size: 14px;
+
+  font-weight: 750;
+
+  line-height: 1.2;
+}
+
+
+.stat-label {
+  margin: 3px 0 0;
+
+  color: #7c899d;
+
+  font-size: 8px;
+
+  font-weight: 650;
+
+  line-height: 1.2;
+
+  letter-spacing: 1px;
+
+  text-transform: uppercase;
+}
+
+/* ===========================
+   HERO METRICS
+=========================== */
+
+.hero-metrics {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 28px;
+
+  margin-top: 30px;
+
+  width: 100%;
+}
+
+
+.hero-metric {
+  min-width: 0;
+}
+
+
+.hero-metric-number {
+  color: #111a30;
+
+  font-size: 32px;
+
+  font-weight: 750;
+
+  line-height: 1.05;
+
+  letter-spacing: -1.4px;
+}
+
+
+.hero-metric-label {
+  margin-top: 8px;
+
+  color: #748198;
+
+  font-size: 10px;
+
+  font-weight: 650;
+
+  line-height: 1.3;
+
+  letter-spacing: 1.4px;
+
+  text-transform: uppercase;
+}
+/* ===========================
+   RIGHT SIDE
+=========================== */
+
+.hero-image-wrapper {
+  position: relative;
+
+  width: 100%;
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+}
+
+
+.hero-image {
+  position: relative;
+
+  width: min(100%, 510px);
+
+  overflow: visible;
+}
+
+
+.hero-img {
+  display: block;
+
+  width: 100%;
+
+  height: 570px;
+
+  object-fit: cover;
+
+  border-radius: 32px;
+
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.95);
+
+  box-shadow:
+    0 25px 60px
+    rgba(15, 23, 42, 0.14);
+
+  position: relative;
+
+  z-index: 1;
+
+  transition:
+    transform 0.6s ease;
+}
+
+
+.hero-image:hover .hero-img {
+  transform: scale(1.015);
+}
+
+
+/* ===========================
+   IMAGE BACKGROUND GLOW
+=========================== */
+
+.hero-image-bg {
+  position: absolute;
+
+  inset: -25px;
+
+  border-radius: 50px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #dbeafe,
+      #ecfeff
+    );
+
+  filter: blur(45px);
+
+  z-index: -1;
+}
+
+
+/* ===========================
+   GLASS
+=========================== */
+
+.glass {
+  background:
+    rgba(255, 255, 255, 0.91);
+
+  backdrop-filter: blur(18px);
+
+  -webkit-backdrop-filter: blur(18px);
+
+  border:
+    1px solid rgba(255, 255, 255, 0.75);
+
+  box-shadow:
+    0 18px 38px
+    rgba(30, 54, 88, 0.12);
+}
+
+
+/* ===========================
+   GOOGLE REVIEW
+=========================== */
+
+.review-card {
+  position: absolute;
+
+  top: 36px;
+
+  right: -20px;
+
+  z-index: 10;
+
+  min-width: 175px;
+
+  padding: 13px 16px;
+
+  border-radius: 18px;
+}
+
+
+.stars {
+  display: flex;
+
+  gap: 3px;
+
+  margin-bottom: 6px;
+
+  color: #14b8a6;
+}
+
+
+.review-card p {
+  margin: 0;
+
+  white-space: nowrap;
+
+  color: #65748a;
+
+  font-size: 11px;
+}
+
+
+.review-card strong {
+  color: #182039;
+
+  font-size: 14px;
+}
+
+
+/* ===========================
+   PAIN FREE CARD
+=========================== */
+
+.pain-card {
+  position: absolute;
+
+  left: -28px;
+
+  bottom: 88px;
+
+  z-index: 10;
+
+  width: 195px;
+
+  padding: 16px;
+
+  border-radius: 19px;
+}
+
+
+.promise-header {
+  display: flex;
+
+  align-items: center;
+
+  gap: 8px;
+
+  color: #2563eb;
+}
+
+
+.promise-header h4 {
+  margin: 0;
+
+  color: #202738;
+
+  font-size: 13px;
+
+  font-weight: 750;
+}
+
+
+.pain-card > p {
+  margin: 7px 0 0;
+
+  color: #75839a;
+
+  font-size: 10px;
+
+  line-height: 1.5;
+}
+
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+
+@media (max-width: 1200px) {
+
+  .hero-container {
+    width: calc(100% - 60px);
+
+    gap: 40px;
+  }
+
+
+  .hero-title {
+    font-size: 58px;
+  }
+
+
+  .hero-img {
+    height: 550px;
+  }
+
+
+  .stat-card {
+    min-width: 145px;
+  }
+    .hero-metrics {
+    gap: 18px;
+  }
+
+  .hero-metric-number {
+    font-size: 28px;
+  }
+}
+
+
+@media (max-width: 1000px) {
+
+  .hero-container {
+    grid-template-columns: 1fr;
+
+    padding-top: 120px;
+
+    text-align: center;
+  }
+
+
+  .hero-content {
+    max-width: 700px;
+
+    margin: 0 auto;
+  }
+
+
+  .hero-badge {
+    margin: 0 auto;
+  }
+
+
+  .hero-description {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+
+  .hero-stats {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+
+  .hero-image-wrapper {
+    margin-top: 30px;
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  .hero-container {
+    width: calc(100% - 32px);
+
+    padding-top: 105px;
+
+    padding-bottom: 60px;
+  }
+
+
+  .hero-title {
+    font-size: 44px;
+
+    letter-spacing: -2.4px;
+  }
+
+
+  .hero-description {
+    font-size: 15px;
+
+    line-height: 1.7;
+  }
+
+
+  .hero-buttons {
+    flex-direction: column;
+
+    align-items: stretch;
+
+    width: 100%;
+  }
+
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+  }
+
+
+  .hero-stats {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 10px;
+  }
+
+
+  .stat-card {
+    min-width: 0;
+
+    width: 100%;
+  }
+
+
+  .hero-img {
+    height: 460px;
+
+    border-radius: 25px;
+  }
+
+
+  .review-card {
+    right: -5px;
+
+    top: 20px;
+
+    transform: scale(0.9);
+
+    transform-origin: right top;
+  }
+
+
+  .pain-card {
+    left: -5px;
+
+    bottom: 25px;
+
+    transform: scale(0.9);
+
+    transform-origin: left bottom;
+  }
+    .hero-metrics {
+    grid-template-columns: 1fr 1fr;
+
+    gap: 24px 15px;
+
+    text-align: left;
+  }
+
+  .hero-metric-number {
+    font-size: 27px;
+  }
+
+  .hero-metric-label {
+    font-size: 9px;
+
+    letter-spacing: 1.1px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .hero-metrics {
+    gap: 20px 10px;
+  }
+
+  .hero-metric-number {
+    font-size: 24px;
+  }
+
+  .hero-metric-label {
+    font-size: 8px;
+  }
+  .hero-title {
+    font-size: 36px;
+
+    letter-spacing: -1.8px;
+  }
+
+
+  .hero-badge {
+    font-size: 9px;
+
+    letter-spacing: 0.4px;
+  }
+
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+
+  .hero-img {
+    height: 380px;
+  }
+}

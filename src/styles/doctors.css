@@ -1,0 +1,343 @@
+/* ==========================================
+   DOCTORS SECTION
+========================================== */
+
+.doctor-section {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.doctor-container {
+  max-width: 1280px;
+  margin: auto;
+}
+
+/* ==========================================
+   SECTION HEADING
+========================================== */
+
+.doctor-heading {
+  text-align: center;
+  max-width: 760px;
+  margin: auto;
+}
+
+.doctor-badge {
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 50px;
+  background: #e8f1ff;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.doctor-heading h2 {
+  margin-top: 20px;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.15;
+}
+
+.doctor-heading h2 span {
+  color: #2563eb;
+}
+
+.doctor-heading p {
+  margin-top: 18px;
+  color: #64748b;
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+/* ==========================================
+   GRID
+========================================== */
+
+.doctor-grid {
+  margin-top: 70px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.doctor-card {
+  background: #ffffff;
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  transition: 0.4s ease;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+}
+
+.doctor-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 45px rgba(15, 23, 42, 0.15);
+}
+/* ==========================================
+   DOCTOR IMAGE
+========================================== */
+
+.doctor-image {
+  position: relative;
+  overflow: hidden;
+  
+}
+
+.doctor-image img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.8s ease;
+}
+
+.doctor-card:hover .doctor-image img {
+  transform: scale(1.08);
+}
+
+/* ==========================================
+   IMAGE OVERLAY
+========================================== */
+
+.doctor-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(15, 23, 42, 0.85),
+    rgba(15, 23, 42, 0.12),
+    transparent
+  );
+}
+
+/* ==========================================
+   RATING BADGE
+========================================== */
+
+.doctor-rating {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  padding: 8px 12px;
+
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.9);
+
+  backdrop-filter: blur(10px);
+
+  color: #0f172a;
+
+  font-size: 13px;
+
+  font-weight: 600;
+}
+
+.doctor-rating svg {
+  color: #14b8a6;
+}
+
+.doctor-rating small {
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* ==========================================
+   NAME SECTION
+========================================== */
+
+.doctor-name {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 22px;
+}
+
+.doctor-name h3 {
+  color: white;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.doctor-name p {
+  margin-top: 6px;
+  color: rgba(255,255,255,0.82);
+  font-size: 14px;
+}
+
+/* ==========================================
+   CONTENT
+========================================== */
+
+.doctor-content {
+  padding: 28px;
+}
+
+.doctor-content h4 {
+  color: #2563eb;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 22px;
+}
+
+.doctor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.doctor-info p {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.doctor-info svg {
+  color: #14b8a6;
+  flex-shrink: 0;
+}
+/* ==========================================
+   BUTTONS
+========================================== */
+
+.doctor-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.doctor-book-btn {
+  flex: 1;
+  padding: 14px 20px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2563eb, #38bdf8);
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.doctor-book-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(37, 99, 235, 0.25);
+}
+
+.doctor-profile-btn {
+  padding: 14px 24px;
+  border: 1px solid #d1d5db;
+  border-radius: 999px;
+  text-decoration: none;
+  color: #0f172a;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.doctor-profile-btn:hover {
+  border-color: #2563eb;
+  color: #2563eb;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 1024px) {
+
+  .doctor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+}
+
+@media (max-width: 768px) {
+
+  .doctor-section {
+    padding: 80px 20px;
+  }
+
+  .doctor-heading h2 {
+    font-size: 2.2rem;
+  }
+
+  .doctor-heading p {
+    font-size: 16px;
+  }
+
+  .doctor-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .doctor-image img {
+    height: 320px;
+  }
+
+  .doctor-content {
+    padding: 24px;
+  }
+
+  .doctor-buttons {
+    flex-direction: column;
+  }
+
+  .doctor-book-btn,
+  .doctor-profile-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+}
+
+@media (max-width: 480px) {
+
+  .doctor-heading h2 {
+    font-size: 1.8rem;
+  }
+
+  .doctor-heading p {
+    font-size: 15px;
+  }
+
+  .doctor-image img {
+    height: 280px;
+  }
+
+  .doctor-name h3 {
+    font-size: 21px;
+  }
+
+  .doctor-content h4 {
+    font-size: 16px;
+  }
+
+  .doctor-info p {
+    font-size: 14px;
+  }
+
+  .doctor-book-btn,
+  .doctor-profile-btn {
+    font-size: 14px;
+    padding: 13px 18px;
+  }
+
+}
